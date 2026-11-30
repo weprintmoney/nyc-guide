@@ -1,5 +1,5 @@
-window.PAGE_COPY={"lede": "Recommendations from Charlcye, with love", "checknote": "Point your AI agent at this page and have it build an itinerary for you based on your preferences."};
-window.PLACES_UPDATED="2026-11-24";
+window.PAGE_COPY={"lede": "Recommendations from Charlcye", "checknote": "Point your AI agent at this page and have it build an itinerary for you based on your preferences."};
+window.PLACES_UPDATED="2026-11-30";
 window.PLACES=[
  {
   "id": "kabawa",
